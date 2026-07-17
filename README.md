@@ -59,20 +59,3 @@ Estrutura:
 
 ### 4. `grafico.png` (RO2)
 Barras empilhadas crédito/débito por mês, com valores anotados.
-
-## Requisitos atendidos
-
-**Obrigatorios**
-- [x] Leitura do CSV com módulo nativo (`csv.DictReader`)
-- [x] Validação e descarte silencioso de linhas inválidas
-- [x] 4+ funções com responsabilidades separadas (8 funções no total)
-- [x] Manipulação de datas com `datetime.strptime` / `strftime`
-- [x] Agrupamento mensal com totais de crédito, débito, saldo, média, maior e menor
-- [x] Identificação de transações suspeitas (> R$ 10.000,00)
-- [x] Exportação em JSON
-- [x] `try/except` em 3+ situações distintas
-- [x] Exibição formatada no terminal com moeda BR (`R$ 1.234,56`)
-
-**Opcionais**
-- [x] RO1: Versão com pandas em arquivo separado (`analise_pandas.py`)
-- [x] RO2: Gráfico de barras empilhadas (`grafico.png`)
