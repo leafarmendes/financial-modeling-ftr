@@ -9,7 +9,7 @@ mensal (RO2).
 
 ### Opção 1 — Google Colab
 1. Abra o `desafio-final.ipynb` no Google Colab
-2. Execute as células em ordem (Cell -> Run All, ou Ctrl+F9)
+2. Execute as células em ordem (Ambiente de Execução -> Executar tudo, ou Ctrl+F9)
 3. O notebook gera `relatorio.json` e `grafico.png` no mesmo diretório
 
 ### Opção 2 — Jupyter local
@@ -23,10 +23,8 @@ Execute as células em ordem. A célula 6 (pandas) e 7 (gráfico) são opcionais
 
 | Arquivo | O que é |
 |---|---|
-| `transacoes.csv` | Dados de entrada (20 registros: 15 válidos, 5 inválidos, 2 suspeitos) |
 | `desafio-final.ipynb` | Notebook principal com 7 células |
 | `analise_pandas.py` | Versão alternativa usando pandas (RO1) |
-| `relatorio.json` | Saída em JSON (gerado ao executar o notebook) |
 | `grafico.png` | Gráfico de barras empilhadas (gerado pela célula 7) |
 
 ## O que o notebook gera
